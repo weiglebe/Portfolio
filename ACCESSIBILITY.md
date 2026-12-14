@@ -2,7 +2,7 @@
 
 **Website:** https://mi349portfolioweigle.netlify.app/  
 **Source repository:** https://github.com/weiglebe/Portfolio  
-**Audit date:** November 5, 2026  
+**Audit date:** December 13, 2026  
 **Tool:** Google PageSpeed Insights (Lighthouse)
 
 ## Audit findings
