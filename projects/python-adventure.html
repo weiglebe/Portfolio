@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Choose Your Own Adventure | Ben Weigle</title>
+  <meta name="description" content="Developed a branching adventure game for MI 250 that tracks inventory and offers multiple endings.">
+  <meta name="author" content="Ben Weigle">
+  <meta name="theme-color" content="#18453b">
+  <meta property="og:title" content="Choose Your Own Adventure | Ben Weigle">
+  <meta property="og:description" content="Developed a branching adventure game for MI 250 that tracks inventory and offers multiple endings.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../final.css">
+  <script src="https://cdn.jsdelivr.net/npm/scrollreveal@4.0.9/dist/scrollreveal.min.js" defer></script>
+  <script src="../site.js" defer></script>
+</head>
+<body>
+  <a href="#main">Skip to main content</a>
+  <header>
+    <p><strong>Ben Weigle</strong> <small>Student. Builder. Problem solver.</small></p>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="../index.html#hero">Home</a></li>
+        <li><a href="../index.html#about">About</a></li>
+        <li><a href="../index.html#projects">Projects</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button type="button" id="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false">
+      <span id="theme-icon" aria-hidden="true">☾</span>
+      <span id="theme-label">Dark mode</span>
+    </button>
+  </header>
+  <main id="main" tabindex="-1" class="case-study">
+    <p><a href="../index.html#projects">Back to all projects</a></p>
+    <section><p class="eyebrow">Python programming · <time datetime="2026-04">April 2026</time></p><h1>Choose Your Own Adventure</h1><p>Developed a branching adventure game for MI 250 that tracks inventory and offers multiple endings.</p><p><strong>Tools:</strong> Python, Turtle graphics.</p><figure><img src="../images/adventure-flow.svg" alt="Conceptual flow from player choices to story outcomes." width="720" height="290"><figcaption>Conceptual diagram based on the original project description, created with ChatGPT assistance. Not a project screenshot.</figcaption></figure></section>
+    <section><h2>Objective and development process</h2><p>The goal was to combine a branching narrative with program logic and graphics. Inventory items affect which choices become available, so the program needs to track state as the player progresses.</p><ol><li>Organize the story into possible choices and outcomes.</li><li>Track inventory and use it to determine available choices.</li><li>Use Turtle graphics to draw visual elements.</li><li>Connect the narrative paths to multiple endings.</li></ol></section>
+<section><h2>Technical considerations</h2><p>Branching stories require consistent state management. A player's earlier choices and inventory need to be reflected in later decisions. The graphics are another part of the program that must work alongside the narrative logic.</p></section>
+<section><h2>Outcome and next steps</h2><p>This assignment helped me practice structuring a larger Python program, tracking game state and combining graphics with program logic. Future improvements could include separating story data from game logic and testing more combinations of choices and inventory items.</p></section>
+    
+    <nav class="project-nav" aria-label="Other projects"><ul><li><a href="aws.html">Static Company Website on AWS</a></li><li><a href="solar-system.html">Unity Solar System Model</a></li></ul></nav>
+  </main>
+  <footer>
+    <p><small>&copy; 2026 Ben Weigle. Built with semantic HTML.</small></p>
+    <p><a href="#main">Back to top</a></p>
+  </footer>
+</body>
+</html>

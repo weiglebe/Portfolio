@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Static Company Website on AWS | Ben Weigle</title>
+  <meta name="description" content="Hosted a static company website on a Windows Server EC2 instance, configured HTTPS and connected a contact form to cloud storage.">
+  <meta name="author" content="Ben Weigle">
+  <meta name="theme-color" content="#18453b">
+  <meta property="og:title" content="Static Company Website on AWS | Ben Weigle">
+  <meta property="og:description" content="Hosted a static company website on a Windows Server EC2 instance, configured HTTPS and connected a contact form to cloud storage.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../final.css">
+  <script src="https://cdn.jsdelivr.net/npm/scrollreveal@4.0.9/dist/scrollreveal.min.js" defer></script>
+  <script src="../site.js" defer></script>
+</head>
+<body>
+  <a href="#main">Skip to main content</a>
+  <header>
+    <p><strong>Ben Weigle</strong> <small>Student. Builder. Problem solver.</small></p>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="../index.html#hero">Home</a></li>
+        <li><a href="../index.html#about">About</a></li>
+        <li><a href="../index.html#projects">Projects</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button type="button" id="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false">
+      <span id="theme-icon" aria-hidden="true">☾</span>
+      <span id="theme-label">Dark mode</span>
+    </button>
+  </header>
+  <main id="main" tabindex="-1" class="case-study">
+    <p><a href="../index.html#projects">Back to all projects</a></p>
+    <section><p class="eyebrow">Cloud infrastructure · <time datetime="2026-04">April 2026</time></p><h1>Static Company Website on AWS</h1><p>Hosted a static company website on a Windows Server EC2 instance, configured HTTPS and connected a contact form to cloud storage.</p><p><strong>Tools:</strong> AWS EC2, Windows Server, IIS, S3, IAM, HTTPS.</p><figure><img src="../images/aws-flow.svg" alt="Conceptual diagram of the browser, web server and cloud storage." width="720" height="290"><figcaption>Conceptual diagram based on the original project description, created with ChatGPT assistance. Not a project screenshot.</figcaption></figure></section>
+    <section><h2>Objective and development process</h2><p>The objective was to move beyond a local HTML website and configure the infrastructure needed to host it and handle contact submissions.</p><ol><li><strong>Hosting:</strong> Configure IIS on the EC2 instance to serve the website files.</li><li><strong>Transport security:</strong> Configure HTTPS using a self-signed certificate for the coursework environment.</li><li><strong>Storage:</strong> Connect the contact form to an S3 bucket.</li><li><strong>Access:</strong> Configure IAM permissions and CORS for the browser-to-storage connection.</li></ol></section>
+<section><h2>Technical considerations</h2><p>IIS served the website, while S3 handled contact-form storage. A browser request to another origin required CORS configuration, and IAM permissions determined which storage actions were allowed.</p><p>A self-signed certificate demonstrates HTTPS in a test environment, but a publicly trusted certificate is appropriate for a conventional production website.</p></section>
+<section><h2>Outcome and next steps</h2><p>The project brought together server configuration, web hosting and cloud storage. A future production version should use a trusted certificate, validate submissions server-side and avoid exposing long-lived storage credentials in client-side code.</p></section>
+    <section><h2>Project link</h2><p><a href="https://github.com/weiglebe/MI361-Company-Website">View on GitHub</a></p></section>
+    <nav class="project-nav" aria-label="Other projects"><ul><li><a href="solar-system.html">Unity Solar System Model</a></li><li><a href="python-adventure.html">Choose Your Own Adventure</a></li></ul></nav>
+  </main>
+  <footer>
+    <p><small>&copy; 2026 Ben Weigle. Built with semantic HTML.</small></p>
+    <p><a href="#main">Back to top</a></p>
+  </footer>
+</body>
+</html>
