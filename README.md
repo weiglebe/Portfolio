@@ -83,5 +83,3 @@ Information Science student, Michigan State University
 - GitHub: [github.com/weiglebe](https://github.com/weiglebe)
 
 ---
-
-&copy; 2026 Benjamin Weigle
